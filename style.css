@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+/**main content**/
+
+#hero {
+  height: 500px;
+  background-color: #e8f5e9;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.content {
+  text-align: center;
+}
+h1 {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+.para {
+  margin-bottom: 10px;
+}
+.btn {
+  padding: 6px;
+  border-radius: 4px;
+}
+
+.img-section {
+  height: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.profile {
+  height: 300px;
+  border-radius: 5rem;
+}
+
+/** about me **/
+
+.about-me {
+  height: 400px;
+  background-color: #a5d6a7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.info-me {
+  width: 50vmin;
+  border: 2px solid green;
+  border-radius: 1rem;
+  padding: 1rem;
+}
+
+/**Skills**/
+
+.skills {
+  height: 300px;
+  background-color: #66bb6a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.list {
+  list-style: none;
+  display: flex;
+}
+.list li {
+  font-size: x-large;
+  font-weight: 600;
+  margin-right: 20px;
+  padding: 1rem;
+  border: 2px solid #a5d6a7;
+  border-radius: 1rem;
+}
+
+/** Contact me **/
+
+.contact-me {
+  height: 300px;
+  color: white;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}

@@ -33,13 +33,14 @@ html {
 }
 
 .links a {
-  color: black;
-  margin-right: 10px;
-  font-size: large;
-  font-weight: 600;
-  padding: 5px;
+  margin-top: 20px;
+  padding: 10px 20px;
   border: 2px solid #66bb6a;
-  border-radius: 1rem;
+  border-radius: 10px;
+  background-color: #66bb6a;
+  color: black;
+  cursor: pointer;
+  font-size: 16px;
   text-decoration: none;
 }
 
@@ -93,17 +94,24 @@ html {
 /** about me **/
 
 .about-me {
-  height: 400px;
+  height: 500px;
   background-color: #a5d6a7;
+
   display: flex;
-  justify-content: center;
+  justify-content: space-evenly;
   align-items: center;
 }
+.about-space {
+  height: 100px;
+  min-width: 40%;
+}
 .info-me {
-  width: 50vmin;
-  border: 2px solid green;
-  border-radius: 1rem;
-  padding: 1rem;
+  margin-top: 10px;
+  margin-right: 50px;
+}
+span {
+  font-size: large;
+  font-weight: 600;
 }
 
 /**Skills**/

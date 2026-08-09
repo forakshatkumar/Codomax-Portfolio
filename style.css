@@ -90,6 +90,9 @@ html {
 .sidebar a:hover {
   background-color: darkgreen;
 }
+#menu {
+  display: none;
+}
 
 /* Hero section */
 #hero {

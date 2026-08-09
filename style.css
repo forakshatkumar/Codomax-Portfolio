@@ -34,6 +34,7 @@ html {
 
 .links a {
   margin-top: 20px;
+  margin-right: 10px;
   padding: 10px 20px;
   border: 2px solid #66bb6a;
   border-radius: 10px;
@@ -42,6 +43,11 @@ html {
   cursor: pointer;
   font-size: 16px;
   text-decoration: none;
+  transition: all 0.3s ease-in;
+}
+.links a:hover {
+  transform: scale(1.1);
+  box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.5);
 }
 
 /* Hero section */
@@ -76,6 +82,11 @@ html {
   background-color: #66bb6a;
   cursor: pointer;
   font-size: 16px;
+  transition: all 0.3s ease-in;
+}
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.5);
 }
 
 .img-section {
@@ -117,37 +128,248 @@ span {
 /**Skills**/
 
 .skills {
-  height: 300px;
+  padding: 80px 10%;
+  background-color: #f5f7f6;
+}
+
+.skills h2 {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.skills > p {
+  color: #666;
+  margin-bottom: 40px;
+}
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+.skills-card {
   background-color: #66bb6a;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  padding: 30px 20px;
+  border-radius: 15px;
+  border: 1px solid #ddd;
+  transition: 0.3s ease;
 }
-.list {
-  list-style: none;
-  display: flex;
+.skills-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
 }
-.list li {
-  font-size: x-large;
-  font-weight: 600;
-  margin-right: 20px;
-  padding: 1rem;
-  border: 2px solid #a5d6a7;
-  border-radius: 1rem;
+
+.skills-card p {
+  color: #e8f5e9;
+}
+
+.skills-card:hover {
+  transform: translateY(-8px);
+  border-color: #66bb6a;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.5);
 }
 
 /** Contact me **/
-
 .contact-me {
-  height: 300px;
-  color: white;
+  padding: 80px 10%;
   background-color: black;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+}
+.contact-me h3 {
+  color: white;
+  font-size: xx-large;
+  margin-bottom: 10px;
+}
+.contact-me p {
+  font-size: large;
+  font-weight: 500;
+}
+.contact-info {
+  height: 250px;
+  background-color: white;
+  padding: 25px;
+  border-radius: 15px;
 }
 
-a {
+.contact-info a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 200px;
+  padding: 12px 20px;
+  border: 2px solid #66bb6a;
+  border-radius: 10px;
+  background-color: #66bb6a;
+  color: black;
+  font-size: 16px;
+  font-weight: 600;
   text-decoration: none;
-  color: white;
+  transition: all 0.3s ease;
+}
+
+.contact-info a:hover {
+  transform: translateY(-4px);
+  background-color: transparent;
+  color: #66bb6a;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 900px) {
+  /* Navbar */
+  .navbar {
+    height: auto;
+    padding: 15px 20px;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .name {
+    width: 100%;
+    text-align: center;
+  }
+
+  .links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .links a {
+    margin: 0;
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+
+  /* Hero */
+  #hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+    padding: 50px 30px;
+  }
+
+  .content {
+    width: 100%;
+  }
+
+  .content h1 {
+    font-size: 42px;
+  }
+
+  .img-section {
+    width: 100%;
+  }
+
+  .profile {
+    width: 300px;
+    height: 300px;
+  }
+
+  /* About */
+  .about-me {
+    height: auto;
+    min-height: 500px;
+    padding: 60px 10%;
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .about-space {
+    height: auto;
+    min-width: 100%;
+  }
+
+  .info-me {
+    margin: 0;
+  }
+
+  /* Skills */
+  .skills-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  /* Navbar */
+  .navbar {
+    margin: 5px;
+    padding: 15px 10px;
+  }
+
+  .links {
+    width: 100%;
+  }
+
+  .links a {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+
+  /* Hero */
+  .header {
+    min-height: auto;
+  }
+
+  #hero {
+    padding: 50px 20px;
+  }
+
+  .content h1 {
+    font-size: 32px;
+  }
+
+  .para {
+    font-size: 17px;
+  }
+
+  .profile {
+    width: 220px;
+    height: 220px;
+  }
+
+  /* About */
+  .about-me {
+    padding: 50px 20px;
+  }
+
+  .about-space {
+    min-width: 100%;
+  }
+
+  /* Skills */
+  .skills {
+    padding: 60px 20px;
+  }
+
+  .skills h2 {
+    font-size: 30px;
+  }
+
+  .skills-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .skills-card {
+    padding: 25px 20px;
+  }
+
+  /* Contact */
+  .contact-me {
+    padding: 60px 20px;
+  }
+
+  .contact-me h3 {
+    font-size: 28px;
+  }
+
+  .contact-info {
+    height: auto;
+    padding: 20px;
+  }
+
+  .contact-info a {
+    width: 100%;
+    max-width: 250px;
+  }
 }

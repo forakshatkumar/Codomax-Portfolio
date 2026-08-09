@@ -9,22 +9,43 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+      integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
   </head>
   <body>
     <!--main content-->
     <div class="header">
       <!-- Navbar section -->
-      <div class="navbar">
+      <nav class="navbar">
         <div class="name">
           <p style="font-size: xx-large; font-weight: 600">Akshat!</p>
         </div>
-        <div class="links">
-          <a href="#hero">Home</a>
-          <a href="#about">About me</a>
-          <a href="#skill">Skills</a>
-          <a href="#personal">Contact me</a>
+        <div class="sidebar">
+          <li>
+            <a href="#" id="close"
+              ><i class="fa-solid fa-xmark" style="color: rgb(30, 48, 80)"></i
+            ></a>
+          </li>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About me</a></li>
+          <li><a href="#skill">Skills</a></li>
+          <li><a href="#personal">Contact me</a></li>
         </div>
-      </div>
+        <div class="links">
+          <a class="hidemobile" href="#hero">Home</a>
+          <a class="hidemobile" href="#about">About me</a>
+          <a class="hidemobile" href="#skill">Skills</a>
+          <a class="hidemobile" href="#personal">Contact me</a>
+          <a href="#" id="menu"
+            ><i class="fa-solid fa-bars" style="color: rgb(30, 48, 80)"></i
+          ></a>
+        </div>
+      </nav>
       <main id="hero">
         <div class="content">
           <h1>Hello, I'm Akshat Kumar</h1>

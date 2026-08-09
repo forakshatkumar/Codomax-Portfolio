@@ -43,11 +43,52 @@ html {
   cursor: pointer;
   font-size: 16px;
   text-decoration: none;
-  transition: all 0.3s ease-in;
+  transition: all 0.1s ease-in;
 }
 .links a:hover {
   transform: scale(1.1);
   box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.5);
+}
+
+/**Sidebar **/
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: 250px;
+
+  display: none;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+
+  background-color: rgba(0, 255, 0, 0.1);
+  backdrop-filter: blur(10px);
+  box-shadow: -10px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar li {
+  width: 100%;
+  height: 50px;
+  list-style: none;
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+
+  width: 100%;
+  height: 100%;
+  padding-left: 20px;
+
+  text-decoration: none;
+  color: black;
+  box-sizing: border-box;
+}
+
+.sidebar a:hover {
+  background-color: darkgreen;
 }
 
 /* Hero section */
@@ -214,29 +255,24 @@ span {
 
 @media (max-width: 900px) {
   /* Navbar */
+  .hidemobile {
+    display: none;
+  }
+
+  #menu {
+    display: flex;
+  }
+
   .navbar {
     height: auto;
+    display: flex;
+    align-items: center;
     padding: 15px 20px;
-    flex-direction: column;
-    gap: 15px;
   }
 
   .name {
     width: 100%;
     text-align: center;
-  }
-
-  .links {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-
-  .links a {
-    margin: 0;
-    padding: 8px 15px;
-    font-size: 14px;
   }
 
   /* Hero */
@@ -294,15 +330,6 @@ span {
   .navbar {
     margin: 5px;
     padding: 15px 10px;
-  }
-
-  .links {
-    width: 100%;
-  }
-
-  .links a {
-    padding: 8px 12px;
-    font-size: 13px;
   }
 
   /* Hero */

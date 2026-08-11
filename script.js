@@ -1,6 +1,7 @@
 const menu = document.querySelector("#menu");
 const close = document.querySelector("#close");
 const sidebar = document.querySelector(".sidebar");
+const cv = document.querySelector("#download-cv");
 
 const send = document.querySelector("#send");
 const enter_name = document.querySelector("#enter-name");
@@ -40,4 +41,8 @@ send.addEventListener("click", (event) => {
   enter_name.value = "";
   enter_mail.value = "";
   msg.value = "";
+});
+
+cv.addEventListener("click", () => {
+  alert("CV is not added yet");
 });

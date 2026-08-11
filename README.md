@@ -1,26 +1,37 @@
 # Personal Portfolio Website
 
-A simple personal portfolio website built as part of **Day 1 of my Codomax Internship**.
+A responsive and interactive personal portfolio website developed throughout my **Codomax Internship**.
 
 ## 🚀 About the Project
 
-This project is a beginner-friendly portfolio website created using **HTML and CSS**. It introduces me, showcases my skills, and provides basic contact information.
+This portfolio showcases my introduction, skills, projects, resume, and contact information. It started as a basic HTML/CSS project and was progressively improved with JavaScript, responsive design, interactive features, and deployment.
 
 ## ✨ Features
 
 - Hero/Home section
 - About Me section
 - Skills section
+- Projects section
+- Project screenshots and descriptions
+- GitHub repository links
+- Live Demo links
 - Contact section
-- Personal information
-- Profile image
-- Clean and simple UI
-- Responsive layout
+- GitHub, LinkedIn, and Email links
+- Contact form with validation
+- Responsive mobile navigation/sidebar
+- Dark/Light mode
+- Smooth scrolling
+- Scroll animations
+- Download CV button
+- Responsive design for different screen sizes
+- Deployed live website
 
 ## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
+- JavaScript
+- Git & GitHub
 
 ## 📂 Project Structure
 
@@ -29,6 +40,9 @@ portfolio/
 │
 ├── index.html
 ├── style.css
+├── script.js
+│
 └── assets/
-    └── profile.jpg
+    ├── profile.jpg
+    └── project-images/
 ```

@@ -218,6 +218,8 @@ span {
 
 /** Projects **/
 .projects {
+  display: grid;
+  justify-content: center;
   text-align: center;
   padding: 60px 10%;
   background-color: #e8f5e9;
@@ -463,6 +465,14 @@ span {
   /* Skills */
   .skills-container {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Projects */
+  .project {
+    justify-content: center;
+  }
+  .project-container {
+    grid-template-columns: repeat(1, 1fr);
   }
 }
 

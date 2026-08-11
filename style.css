@@ -212,6 +212,77 @@ span {
   box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.5);
 }
 
+/** Projects **/
+.projects {
+  text-align: center;
+  padding: 60px 10%;
+  background-color: #e8f5e9;
+}
+.projects h2 {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.projects > p {
+  color: #666;
+  margin-bottom: 40px;
+}
+.project-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.project-cards {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  height: 400px;
+  width: 300px;
+  padding: 20px;
+  border: 2px solid #66bb6a;
+  border-radius: 15px;
+  transition: all 0.3s ease-in;
+}
+.project-cards:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.5);
+}
+
+.project-cards img {
+  background-size: cover;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  border: 2px solid black;
+  width: 100%;
+}
+.project-cards h3 {
+  margin-bottom: 15px;
+  color: #1b1b1b;
+}
+.project-cards p {
+  margin-bottom: 10px;
+}
+#project-btn {
+  margin-top: 10px;
+  padding: 10px 10px;
+  border: 2px solid #66bb6a;
+  border-radius: 10px;
+  background-color: #66bb6a;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease-in;
+}
+#project-btn a {
+  text-decoration: none;
+  color: black;
+}
+#project-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.5);
+}
+
 /** Contact me **/
 .contact-me {
   padding: 30px 10%;

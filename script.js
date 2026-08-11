@@ -2,6 +2,7 @@ const menu = document.querySelector("#menu");
 const close = document.querySelector("#close");
 const sidebar = document.querySelector(".sidebar");
 const cv = document.querySelector("#download-cv");
+const side_menu = document.querySelectorAll(".sidebar-menu");
 
 const send = document.querySelector("#send");
 const enter_name = document.querySelector("#enter-name");
@@ -16,6 +17,12 @@ menu.addEventListener("click", () => {
 close.addEventListener("click", () => {
   sidebar.style.display = "none";
   menu.style.display = "flex";
+});
+side_menu.forEach((item) => {
+  item.addEventListener("click", () => {
+    sidebar.style.display = "none";
+    menu.style.display = "flex";
+  });
 });
 
 send.addEventListener("click", (event) => {

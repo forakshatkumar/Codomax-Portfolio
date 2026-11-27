@@ -1,48 +1,5 @@
-# Personal Portfolio Website
+# Akshat Kumar — Portfolio
 
-A responsive and interactive personal portfolio website developed throughout my **Codomax Internship**.
+Responsive static portfolio built with HTML, CSS and JavaScript. Open index.html or run `python -m http.server 8000` and visit http://localhost:8000. Deploy the folder to GitHub Pages with index.html at the publishing root. No build or dependencies required.
 
-## 🚀 About the Project
-
-This portfolio showcases my introduction, skills, projects, resume, and contact information. It started as a basic HTML/CSS project and was progressively improved with JavaScript, responsive design, interactive features, and deployment.
-
-## ✨ Features
-
-- Hero/Home section
-- About Me section
-- Skills section
-- Projects section
-- Project screenshots and descriptions
-- GitHub repository links
-- Live Demo links
-- Contact section
-- GitHub, LinkedIn, and Email links
-- Contact form with validation
-- Responsive mobile navigation/sidebar
-- Dark/Light mode
-- Smooth scrolling
-- Scroll animations
-- Download CV button
-- Responsive design for different screen sizes
-- Deployed live website
-
-## 🛠️ Technologies Used
-
-- HTML5
-- CSS3
-- JavaScript
-- Git & GitHub
-
-## 📂 Project Structure
-
-```text
-portfolio/
-│
-├── index.html
-├── style.css
-├── script.js
-│
-└── assets/
-    ├── profile.jpg
-    └── project-images/
-```
+Project details, screenshots, links, mobile navigation and email draft contact form are included. The form uses the visitor's email app; it does not send messages itself. No resume file was supplied, so a nonfunctional CV button was removed. Add a real resume PDF and download link when available. Featured projects include ExpensePlus, The Patron Index and To Do List. ExpensePlus and The Patron Index use their supplied Vercel dashboard and GitHub repository links. External links should be verified online before publishing.

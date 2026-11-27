@@ -1,183 +1,301 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Akshat Kumar — computer science student, aspiring developer and project builder."
+    />
+    <meta name="theme-color" content="#f7f6f0" />
+    <meta property="og:title" content="Akshat Kumar | Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Ideas brought to life through code and creativity."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <title>Akshat Kumar | Portfolio</title>
     <link rel="stylesheet" href="style.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
-      integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
+    <script src="script.js" defer></script>
   </head>
   <body>
-    <!--main content-->
-    <div class="header">
-      <!-- Navbar section -->
-      <nav class="navbar">
-        <div class="name">
-          <p style="font-size: xx-large; font-weight: 600">Akshat!</p>
+    <a class="skip" href="#hero">Skip to content</a>
+    <header>
+      <nav class="wrap nav" aria-label="Main navigation">
+        <a class="signature" href="#hero">Akshat.</a
+        ><button
+          id="menu"
+          aria-expanded="false"
+          aria-controls="navlinks"
+          aria-label="Open menu"
+        >
+          ☰
+        </button>
+        <div id="navlinks">
+          <a href="#about">About</a><a href="#skill">Skills</a
+          ><a href="#experience">Experience</a><a href="#projects">Works</a
+          ><a href="#personal">Contact</a>
         </div>
-        <div class="sidebar">
-          <li>
-            <a href="#" id="close"
-              ><i class="fa-solid fa-xmark" style="color: rgb(30, 48, 80)"></i
-            ></a>
-          </li>
-          <li><a href="#hero" class="sidebar-menu">Home</a></li>
-          <li><a href="#about" class="sidebar-menu">About me</a></li>
-          <li><a href="#skill" class="sidebar-menu">Skills</a></li>
-          <li><a href="#personal" class="sidebar-menu">Contact me</a></li>
-        </div>
-        <div class="links">
-          <a class="hidemobile" href="#hero">Home</a>
-          <a class="hidemobile" href="#about">About me</a>
-          <a class="hidemobile" href="#skill">Skills</a>
-          <a class="hidemobile" href="#personal">Contact me</a>
-          <a href="#" id="menu"
-            ><i class="fa-solid fa-bars" style="color: rgb(30, 48, 80)"></i
-          ></a>
-        </div>
+        <a class="nav-contact" href="mailto:forakshatkumar@gmail.com"
+          >Say hello ↗</a
+        >
       </nav>
-      <main id="hero">
-        <div class="content">
-          <h1>Hello, I'm Akshat Kumar</h1>
-          <p class="para">Student | Aspiring Developer</p>
-          <p class="para">
-            I’m learning C++, DSA and Full Stack Web Development.
+    </header>
+    <main>
+      <section id="hero" class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-left">
+            <span class="eyebrow">STUDENT · ASPIRING DEVELOPER</span>
+            <h1>Hey there,<br />I'm Akshat.</h1>
+            <a class="email" href="mailto:forakshatkumar@gmail.com"
+              >forakshatkumar@gmail.com</a
+            >
+            <div class="hero-stat">
+              <strong>03</strong><span>Featured<br />projects</span>
+            </div>
+          </div>
+          <div class="portrait">
+            <svg viewBox="0 0 400 450" aria-hidden="true">
+              <g fill="#256d69">
+                <path
+                  d="M18 235 310 25 275 70 365 32 317 103 392 82 340 160 40 350 80 283 8 309Z"
+                />
+                <path
+                  d="M28 368 385 145 348 214 393 207 337 287 51 443 85 385 16 420Z"
+                />
+              </g></svg
+            ><img
+              src="assets/Profile-pic.jpg"
+              alt="Portrait of Akshat Kumar"
+              width="800"
+              height="800"
+            />
+          </div>
+          <div class="hero-right">
+            <p>
+              I enjoy building meaningful digital experiences and solving
+              problems through code.
+            </p>
+            <a class="button" href="#projects">View my work ↗</a>
+            <div class="hero-social">
+              <a href="https://github.com/forakshatkumar">GitHub ↗</a
+              ><a href="https://www.linkedin.com/in/forakshatkumar/"
+                >LinkedIn ↗</a
+              >
+            </div>
+            <div class="degree">
+              <span>✳</span>
+              <p>B.Tech Student<br />ABES Engineering College</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="about" class="section">
+        <div class="wrap about-grid">
+          <div id="skill" class="skills">
+            <article>
+              <span class="circle teal">⌘</span>
+              <div>
+                <h3>Frontend Development</h3>
+                <p>HTML · CSS · JavaScript · React</p>
+              </div>
+            </article>
+            <article>
+              <span class="circle gold">&lt;/&gt;</span>
+              <div>
+                <h3>Programming</h3>
+                <p>C++ · Problem solving</p>
+              </div>
+            </article>
+            <article>
+              <span class="circle coral">◇</span>
+              <div>
+                <h3>Data Structures</h3>
+                <p>DSA · Algorithms</p>
+              </div>
+            </article>
+          </div>
+          <div class="about-copy">
+            <span class="eyebrow">A LITTLE ABOUT ME</span>
+            <h2>What I do.</h2>
+            <p>
+              I’m a B.Tech student at ABES Engineering College with a strong
+              interest in software development, problem-solving and building
+              practical projects.
+            </p>
+            <p>
+              I enjoy turning ideas into functional projects, exploring new
+              technologies and strengthening my fundamentals through hands-on
+              experience.
+            </p>
+            <div class="stats">
+              <div><strong>3</strong><span>Featured projects</span></div>
+              <div><strong>6</strong><span>Core skills</span></div>
+            </div>
+            <p class="location">Based in Bareilly, Uttar Pradesh, India.</p>
+          </div>
+        </div>
+      </section>
+      <section id="experience" class="section ivory">
+        <div class="wrap">
+          <h2 class="center">My journey.</h2>
+          <div class="timeline">
+            <article>
+              <div>
+                <h3>ABES Engineering College</h3>
+                <p>Current education</p>
+              </div>
+              <span class="dot teal"></span>
+              <div>
+                <h3>B.Tech Student</h3>
+                <p>
+                  Learning programming, data structures and web development
+                  while building practical projects.
+                </p>
+              </div>
+            </article>
+            <article>
+              <div>
+                <h3>Codomax</h3>
+                <p>Internship</p>
+              </div>
+              <span class="dot coral"></span>
+              <div>
+                <h3>Portfolio Development</h3>
+                <p>
+                  Developed and progressively improved a responsive personal
+                  portfolio using HTML, CSS and JavaScript.
+                </p>
+              </div>
+            </article>
+            <article>
+              <div>
+                <h3>Personal Projects</h3>
+                <p>Independent learning</p>
+              </div>
+              <span class="dot gold"></span>
+              <div>
+                <h3>Full Stack Development</h3>
+                <p>
+                  Building end-to-end web applications with responsive
+                  interfaces, backend logic, API integration and data
+                  management. Exploring practical solutions through ExpensePlus
+                  and The Patron Index, with a focus on usability, analytics and
+                  deployment.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="projects" class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <h2>My latest works.</h2>
+              <p>Ideas brought to life through code and creativity.</p>
+            </div>
+            <a
+              class="email"
+              href="https://github.com/forakshatkumar?tab=repositories"
+              >Explore more works ↗</a
+            >
+          </div>
+          <div class="project-grid" id="project-grid"></div>
+        </div>
+      </section>
+      <section class="section ivory highlights">
+        <div class="wrap">
+          <h2 class="center">Always learning.</h2>
+          <p class="center">
+            Building a foundation through practice, curiosity and real projects.
           </p>
-          <button class="btn"><a href="#projects">View My Work</a></button>
+          <div class="highlight-grid">
+            <article>
+              <span class="circle teal">01</span>
+              <h3>Build</h3>
+              <p>Turn ideas into useful, functional web applications.</p>
+            </article>
+            <article>
+              <span class="circle gold">02</span>
+              <h3>Learn</h3>
+              <p>Strengthen programming and problem-solving fundamentals.</p>
+            </article>
+            <article>
+              <span class="circle coral">03</span>
+              <h3>Improve</h3>
+              <p>Keep exploring technologies and refining my work.</p>
+            </article>
+          </div>
         </div>
-        <div class="img-section">
-          <img src="assets/Profile-pic.jpg" class="profile" />
+      </section>
+    </main>
+    <footer id="personal" class="section">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <h2>Let's make something<br />amazing together.</h2>
+            <h3 class="say">
+              Start by
+              <a class="email" href="mailto:forakshatkumar@gmail.com"
+                >saying hi.</a
+              >
+            </h3>
+            <p>forakshatkumar@gmail.com</p>
+            <div class="social">
+              <a href="https://github.com/forakshatkumar">GitHub ↗</a
+              ><a href="https://www.linkedin.com/in/forakshatkumar/"
+                >LinkedIn ↗</a
+              ><a href="https://linktr.ee/forakshatkumar">Linktree ↗</a>
+            </div>
+          </div>
+          <form id="contact-form">
+            <h3>Drop me a message</h3>
+            <label for="name">Name</label
+            ><input
+              id="name"
+              name="name"
+              required
+              autocomplete="name"
+              maxlength="100"
+            /><label for="mail">Email</label
+            ><input
+              id="mail"
+              name="email"
+              type="email"
+              required
+              autocomplete="email"
+            /><label for="message">Message</label
+            ><textarea
+              id="message"
+              name="message"
+              rows="4"
+              required
+              maxlength="2000"
+            ></textarea
+            ><button class="button" type="submit">Open email draft ↗</button>
+            <p class="form-note" id="form-status" role="status">
+              Opens your email app. Send the draft there to contact me.
+            </p>
+          </form>
         </div>
-      </main>
-    </div>
-
-    <div class="about-me" id="about">
-      <div class="about-space">
-        <h1></h1>
-      </div>
-      <div class="about-info">
-        <p style="font-size: x-large; font-weight: 500">About Akshat.</p>
-        <p class="info-me">
-          I’m a B.Tech student at ABES Engineering College with a strong
-          interest in software development, problem-solving, and building
-          practical projects. I’m currently learning and improving my skills in
-          C++, DSA, HTML, CSS, JavaScript, and React. I enjoy turning ideas into
-          functional projects, exploring new technologies, and challenging
-          myself with coding problems. I’m focused on continuously learning,
-          strengthening my fundamentals, and gaining hands-on experience through
-          projects and real-world opportunities.
-        </p>
-        <br />
-        <p><span>Name :</span> Akshat Kumar</p>
-        <p><span>Age :</span> 21</p>
-        <p><span>From :</span> Bareilly, U.P., India</p>
-        <p><span>Contact :</span> forakshatkumar@gmail.com</p>
-        <button class="btn" id="download-cv" style="color: white">Download CV</button>
-      </div>
-    </div>
-    <!--Skills Section-->
-    <section class="skills" id="skill">
-      <h2>SKILLS</h2>
-      <p>Technologies I'm Learning</p>
-      <div class="skills-container">
-        <div class="skills-card">
-          <h3>HTML</h3>
-          <p>Web Structure</p>
-        </div>
-        <div class="skills-card">
-          <h3>CSS</h3>
-          <p>Styling and Designing</p>
-        </div>
-        <div class="skills-card">
-          <h3>JavaScript</h3>
-          <p>Logic behind the webpage</p>
-        </div>
-        <div class="skills-card">
-          <h3>React JS</h3>
-          <p>Framwork of JavaScript</p>
-        </div>
-        <div class="skills-card">
-          <h3>DSA</h3>
-          <p>Data Structure & problem solving</p>
-        </div>
-        <div class="skills-card">
-          <h3>C++</h3>
-          <p>Programming Language</p>
-        </div>
-      </div>
-    </section>
-
-    <!--Project Section-->
-    <div class="projects" id="projects">
-      <h2>Projects</h2>
-      <p>Projects that i have worked on</p>
-      <div class="project-container">
-      <div class="project-cards">
-        <img src="assets/expense_tracker.png">
-        <h3>Expense Tracker</h3>
-        <p>A simple web app to track, manage, and visualize daily expenses with an easy-to-use interface.</p>
-        <button id="project-btn"><a href="https://github.com/forakshatkumar/Project-Expense_Tracker.git"><i class="fa-brands fa-github" style="color: rgb(0, 0, 0);"></i> Github</a></button>
-        <button id="project-btn"><a href="https://forakshatkumar.github.io/Project-Expense_Tracker/"><i class="fa-solid fa-play" style="color: rgb(0, 0, 0);"></i> Live Demo</a></button>
-      </div>
-      <div class="project-cards">
-        <img src="assets/tic_tac_toe.png">
-        <h3>Tic Tac Toe</h3>
-        <p>A classic two-player Tic Tac Toe game with turn-based gameplay, winner detection, and a reset feature.</p>
-        <button id="project-btn"><a href="https://github.com/forakshatkumar/Project-TTT.git"><i class="fa-brands fa-github" style="color: rgb(0, 0, 0);"></i> Github</a></button>
-        <button id="project-btn"><a href="https://forakshatkumar.github.io/Project-TTT/"><i class="fa-solid fa-play" style="color: rgb(0, 0, 0);"></i> Live Demo</a></button>
-      </div>
-      <div class="project-cards">
-        <img src="assets/to_do_list.png">
-        <h3>To Do List</h3>
-        <p>
-          A task management app that lets users add, complete, and delete tasks while keeping things organized
-        </p>
-        <button id="project-btn"><a href="https://github.com/forakshatkumar/Project-To_do_list.git"><i class="fa-brands fa-github" style="color: rgb(0, 0, 0);"></i> Github</a></button>
-        <button id="project-btn"><a href="https://forakshatkumar.github.io/Project-To_do_list/"><i class="fa-solid fa-play" style="color: rgb(0, 0, 0);"></i> Live Demo</a></button>
-      </div>
-      </div>
-    </div>
-
-    <!--contact me-->
-    <footer class="contact-me" id="personal">
-      <h3>Contact Me :</h3>
-      <div class="contact-info">
-        <p>Name : Akshat Kumar</p>
-        <p>Email - forakshatkumar@gmail.com</p>
-        <div class="contact-form">
-          <p>Enter Name:</p>
-          <input type="text" id="enter-name" placeholder="Name" />
-          <p>Enter email:</p>
-          <input type="email" id="enter-mail" placeholder="E-mail" />
-          <p>Message :</p>
-          <textarea id="message" name="message" id="msg" "rows="4" required></textarea>
-          <button class="send" id="send">
-            Send <i class="fa-solid fa-paper-plane" style="color: #66bb6a"></i>
-          </button>
-        </div>
-        <div class="linktree">
-          <a href="https://github.com/forakshatkumar"
-            ><i class="fa-brands fa-github" style="color: #66bb6a"></i
-          ></a>
-          <a href="https://www.linkedin.com/in/forakshatkumar/"
-            ><i class="fa-brands fa-linkedin" style="color: #66bb6a"></i
-          ></a>
-          <a href="https://linktr.ee/forakshatkumar"
-            ><i class="fa-brands fa-linktree" style="color: #66bb6a"></i
-          ></a>
+        <div class="bottom">
+          <a class="signature" href="#hero">Akshat.</a
+          ><span>© <span id="year">2026</span> Akshat Kumar.</span
+          ><a href="#hero">Back to top ↑</a>
         </div>
       </div>
     </footer>
+    <dialog id="project-dialog" aria-labelledby="dialog-title">
+      <button class="close" aria-label="Close project details">×</button
+      ><img id="dialog-image" alt="" />
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-description"></p>
+      <div class="social">
+        <a id="dialog-github" class="button">GitHub ↗</a
+        ><a id="dialog-live" class="button secondary">Live demo ↗</a>
+      </div>
+    </dialog>
   </body>
-  <script src="script.js"></script>
 </html>
